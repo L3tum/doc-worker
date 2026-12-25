@@ -49,7 +49,7 @@ paddlepaddle==3.3.0
 # (openapi/models.py imported PYDANTIC_V2 from the new _compat package,
 # which no longer defines it) and broke CI's unpinned `fastapi` install.
 # 0.138.1 + starlette 1.3.1 + pydantic 2.13.4 is the known-good set.
-fastapi==0.138.1
+fastapi==0.168.5
 starlette==1.3.1
 pydantic==2.13.4
 uvicorn[standard]
